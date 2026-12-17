@@ -694,14 +694,6 @@
                           <text value="Статистика:"/>
                         </properties>
                       </component>
-                      <component id="7ee69" class="javax.swing.JButton" binding="button_statDateSupply">
-                        <constraints>
-                          <grid row="16" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
-                        </constraints>
-                        <properties>
-                          <text value="Срок поставки"/>
-                        </properties>
-                      </component>
                       <component id="d17e8" class="javax.swing.JButton" binding="button_statMinVolume">
                         <constraints>
                           <grid row="19" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
@@ -766,7 +758,7 @@
                       <grid id="f4e67" layout-manager="GridLayoutManager" row-count="4" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
                         <margin top="0" left="0" bottom="0" right="0"/>
                         <constraints>
-                          <grid row="18" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                          <grid row="17" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
                         </constraints>
                         <properties/>
                         <border type="none"/>
@@ -813,10 +805,18 @@
                       </grid>
                       <component id="6d750" class="javax.swing.JLabel">
                         <constraints>
-                          <grid row="17" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                          <grid row="16" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
                         </constraints>
                         <properties>
                           <text value="Пользовательские критерии"/>
+                        </properties>
+                      </component>
+                      <component id="7ee69" class="javax.swing.JButton" binding="button_statDateSupply">
+                        <constraints>
+                          <grid row="18" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <text value="Срок поставки"/>
                         </properties>
                       </component>
                     </children>

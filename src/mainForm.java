@@ -3572,7 +3572,7 @@ public class mainForm extends JFrame {
 //            StatusLabel.setText("Статус: готов к работе");
 
             // Если у вас есть другие элементы (например, ProgressBar), их тоже можно сбросить
-             ParserProgressBar.setValue(0);
+            ParserProgressBar.setValue(0);
         });
     }
 
